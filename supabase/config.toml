@@ -1,0 +1,4 @@
+project_id = "uncgzuvmwkxjjocnnvcc"
+
+[functions.bulk-upload-participants]
+verify_jwt = false
